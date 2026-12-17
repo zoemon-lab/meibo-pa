@@ -1,0 +1,17 @@
+{
+  "name": "メイボパッ｜名簿から表がパッとできる",
+  "short_name": "メイボパッ",
+  "description": "名簿を入れておけば、座席表・そうじ当番表・委員会係表・面談表・班分け・日直表・チェック表がパッとできる。データは端末の中だけ。",
+  "id": "/meibo-pa/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f4f1",
+  "theme_color": "#f0642d",
+  "lang": "ja",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
